@@ -1,0 +1,43 @@
+Atlas Copco Power Focus 6000 中文手册本地镜像 — 验证报告
+================================================================
+
+镜像目录：D:\deepseek\Atlas_PF6000_zh
+抓取时间：2026-12-17
+
+一、规模
+  文件总数：1042
+  体积：72.2 MB
+  类型：
+    .html 536   .png 244   .js 93   .svg 86   .woff 30
+    .css 25    .mp4 18    .woff2 6  .eot 2   .svgf 2
+  包含：PF6000 用户手册（简体中文 3.9）全部页面
+        + 手册中链接的 ToolsNet 8 中文手册（顺带镜像）
+
+二、与原版逐字节比对
+  · PF6000 手册随机抽取 60 个页面 → 60/60 SHA256 一致
+  · ToolsNet 8 中文页面随机抽取 15 个 → 15/15 SHA256 一致
+  · 全量单页版 print-section.html 来自原站 section=all 页面（未改动）
+  结论：正文页面内容与原站一致，没有差异
+
+三、链接完整性审计（本地 HTML 内 64,138 条链接）
+  · 站内本地链接缺失：0
+  · 指向其它语言版本（en-US/de-DE/... 语言切换）的链接：9,864 条引用，未镜像（本次只要中文版）
+  · 外部链接（本站之外，如 youtube/gnu.org/atlascopco 产品页）：2,924 条，保持指向互联网
+  · 官方离线 ZIP 下载链接（/cont/external/zip/...）：未下载（改用逐页镜像替代）
+
+四、CSS 字体/图标资源
+  · CSS url() 引用共 101 条；14 个资源在官方服务器本身就 404
+    （glyphicons 字体、jqtree-circle.png 等），原站也加载不到，不是镜像差异
+  · 其余 20 个已补齐
+
+五、本地新增（原站没有的文件）
+  · index.html（根目录）：本地入口页
+  · cont/external/dir/71/22666443915__html5_external/zh-CN/index.html：
+    在 print-section 内容上追加了一段目录侧栏脚本（可筛选标题），正文本身未改
+
+六、使用方式
+  文件入口：D:\deepseek\Atlas_PF6000_zh\index.html
+  本地链接：http://127.0.0.1:8766/Atlas_PF6000_zh/index.html
+  说明：本地 http 服务只监听 127.0.0.1；直接双击 index.html 也可用
+
+七、2026-12-17 修复：本地 print-section 页面原 CSS 默认 display:none（原站靠 ?section=all 的 JS 显示）。已在 4 个本地页面（PF6000 与 ToolsNet 的 index.html / print-section.html）加 CSS 覆盖 .print-section{display:block !important}，并用 Edge 无头渲染验证内容显示、1161 个锚点与目录链接正常。

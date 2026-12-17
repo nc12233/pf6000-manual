@@ -1,0 +1,9 @@
+﻿.off-canvas #content-container { margin-bottom: 0; margin-left: 0; margin-top: 0; }
+ul.ac-chapter-toc-main { display: none; }
+.linklist-container { display: none; }
+.filter-container { display: none; }
+h1 { margin-top: 0.5em; }
+.print-section { display: none; }
+.print-section-only { display: block; }
+.schema-title-page .jumbotron { margin: 0; padding: 0; }
+.schema-title-page .jumbotron .container { margin: 0; padding: 0; }

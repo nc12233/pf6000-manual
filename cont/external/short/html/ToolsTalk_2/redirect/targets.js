@@ -1,0 +1,1 @@
+﻿redirectTargets = {"en-US":{"*":"en-US\/index.html","ToolsTalk_2":"en-US\/31838309771.html"}};

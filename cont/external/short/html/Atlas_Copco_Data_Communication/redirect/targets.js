@@ -1,0 +1,1 @@
+﻿redirectTargets = {"en-US":{"*":"en-US\/index.html","Atlas_Copco_Data_Communication":"en-US\/32549662347.html"}};
